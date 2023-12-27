@@ -1,0 +1,1 @@
+The `./tests/` directory contains the tests of the library.
