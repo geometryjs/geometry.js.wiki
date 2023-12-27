@@ -1,0 +1,1 @@
+The `./src/` directory contains all the source code for this library.
