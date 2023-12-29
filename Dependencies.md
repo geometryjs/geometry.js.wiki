@@ -47,9 +47,9 @@ When adding a production dependency, it is necessary to consider the following:
   The license of the dependency must be compatible with the license of the library.
 - Is the dependency maintained?  
   Avoiding dependencies that are not maintained is a must. We do not want to depend on a library that is not maintained, because it could stop working at any time.
-- Is the dependency secure?
+- Is the dependency secure?  
   As our library isn't made for networking/infrastructural purposes, we don't need to worry too much about security. We however still need to avoid critical bugs like remote code execution, which could be used to compromise the user's system.
-- Is the footprint of the dependency acceptable?
+- Is the footprint of the dependency acceptable?  
   One of the key goals of the library is to be as lightweight and as fast as possible. It is important to consider the performance and size impact of the dependency. When using functions from a dependency, make sure that the functions do only what you need them to do (no unnecessary checks or side effects). Do not however over-optimize. If a call is made infrequently, it is not necessary to optimize it. A good rule of thumb is to care about performance, when the function is called during a calculation of some GeometryObjects property. For example exporting and file operations are not performance critical, so it is not necessary to optimize them.
 
 It is also a good idea to loosely couple the dependency with the library. This means that the dependency should be used only in a few places in the library and that it should be possible to easily replace it with another dependency or with a custom implementation.  
