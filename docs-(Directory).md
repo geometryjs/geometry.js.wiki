@@ -1,1 +1,0 @@
-The `./docs/` directory contains all files related to the documentation of the library.
