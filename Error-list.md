@@ -1,1 +1,1 @@
-List of all the errors thrown by the library by id.
+List of all the errors thrown by the library by id. This list has no particular order. If you encounter an error, that is not on this list, please create an issue.
