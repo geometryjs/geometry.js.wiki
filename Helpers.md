@@ -1,0 +1,1 @@
+Information about helpers. Only mention important ones. All should be documented with JSDoc and other code comments. 
