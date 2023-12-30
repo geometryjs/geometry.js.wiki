@@ -1,0 +1,1 @@
+List of all the errors thrown by the library by id.
