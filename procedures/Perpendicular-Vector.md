@@ -2,7 +2,7 @@
 
 ## Goal
 
-The goal of the [perpendicular vector procedure](../../src/procedures/derived/perpendicularVector.ts) is to find a vector that is perpendicular to a given vector.
+The goal of the [perpendicular vector procedure](https://github.com/geometryjs/geometry.js/tree/main/src/procedures/derived/perpendicularVector.ts) is to find a vector that is perpendicular to a given vector.
 
 ## Inputs
 

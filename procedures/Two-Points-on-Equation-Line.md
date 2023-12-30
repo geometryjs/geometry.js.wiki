@@ -2,7 +2,7 @@
 
 ## Goal
 
-The goal of the [two points on equation line procedure](../../src/procedures/derived/pointsOnLine.ts) is to find two points on a line given by an equation.
+The goal of the [two points on equation line procedure](https://github.com/geometryjs/geometry.js/tree/main/src/procedures/derived/pointsOnLine.ts) is to find two points on a line given by an equation.
 
 ## Inputs
 
