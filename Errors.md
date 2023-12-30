@@ -1,0 +1,1 @@
+Custom errors of the library.
