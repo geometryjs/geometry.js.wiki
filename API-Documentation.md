@@ -2,9 +2,9 @@ This library has automatic API documentation. The documentation is generated fro
 
 ## How to write documentation
 
-The documentation is extracted from source code comments. The comments are written in [JSDoc](https://jsdoc.app/) format. Documentation can be provided to any exported or non-exported name. All interfaces should however be well documented as they are the main way of interacting with the library.
+The documentation is extracted from source code comments. The comments are written in [JSDoc](https://jsdoc.app/) format. Documentation can be provided for any exported or non-exported name. All interfaces should, however, be well-documented as they are the main way of interacting with the library.
 
-Comment can look something like this:
+A comment can look something like this:
 
 ```typescript
 /**
