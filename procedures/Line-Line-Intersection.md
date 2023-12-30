@@ -1,5 +1,3 @@
-# Line Line Intersection
-
 ## Description
 
 This procedure finds the intersection point between two lines.

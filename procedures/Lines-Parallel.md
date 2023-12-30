@@ -1,5 +1,3 @@
-# Lines Parallel 
-
 ## Description
 
 This procedure is used determine if a number of lines are parallel.

@@ -1,5 +1,3 @@
-# Line c Coefficient
-
 ## Goal
 
 The goal of the [line c coefficient procedure](https://github.com/geometryjs/geometry.js/tree/main/src/procedures/derived/lineEquation.ts) is to find the $c$ coefficient of a line equation in the form of $ax + bx + c = 0$.
