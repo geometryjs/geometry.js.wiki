@@ -18,7 +18,7 @@ The unbound objects are created and hold their data. They aren't automatically u
 Geometry.js provides API documentation in the form of JSDoc. More information on the documentation is available on the [[API documentation]] page.  
 Geometry.js also provides a wiki. The wiki contains information about the library itself, how to use it and how it works.  
 The wiki also contains information you may need when contributing to the library.  
-If you have any questions, you can ask them on the [[Discussions]] page or you can create an issue.
+If you have any questions, you can ask them on the [Discussions](https://github.com/geometryjs/geometry.js/discussions) page or you can create an issue.
 
 ## Contributing
 
