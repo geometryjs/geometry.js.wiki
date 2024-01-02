@@ -43,5 +43,5 @@ The root directory contains the following files:
   The `package.json` file contains information about the library. It is used by the npm package manager (or any other package manager). It also contains scripts that can be run using the npm package manager (or any other package manager).
 * `tsconfig.json`  
   The `tsconfig.json` file contains configuration for the [TypeScript](https://www.typescriptlang.org/) compiler. It is used by the TypeScript compiler.
-* `typedoc.json`
+* `typedoc.json`  
 The `typedoc.json` file contains configuration for the [TypeDoc](https://typedoc.org/) documentation generator. It is used by the TypeDoc documentation generator.
