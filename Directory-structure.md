@@ -27,7 +27,7 @@ The root directory contains the following files:
   The `.prettierrc` file contains configuration for the [Prettier](https://prettier.io/) code formatter. It is used by the Prettier code formatter.
 * `CODE_OF_CONDUCT.md`  
   The `CODE_OF_CONDUCT.md` file contains the code of conduct for the library. It is used by the GitHub repository.
-* `CONTRIBUTING.md`
+* `CONTRIBUTING.md`  
   The `CONTRIBUTING.md` file contains information about how to contribute to the library. It is used by the GitHub repository.
 * `LICENSE`  
   The `LICENSE` file contains the license of the library.
@@ -35,13 +35,13 @@ The root directory contains the following files:
   The `README.md` file contains the readme of the library. It is used by the GitHub repository, the npm package, and the API documentation.
 * `SECURITY.md`  
   The `SECURITY.md` file contains information about security and how to report possible security vunerabilities. It is used by the GitHub repository.
-* `jest.config.js`
+* `jest.config.js`  
   The `jest.config.js` file contains configuration for the [Jest](https://jestjs.io/) testing framework. It is used by the Jest testing framework.
-* `package-lock.json`
+* `package-lock.json`  
   The `package-lock.json` file contains information about the exact versions of all dependencies. It is used by the npm package manager (or any other package manager).
-* `package.json`
+* `package.json`  
   The `package.json` file contains information about the library. It is used by the npm package manager (or any other package manager). It also contains scripts that can be run using the npm package manager (or any other package manager).
 * `tsconfig.json`  
   The `tsconfig.json` file contains configuration for the [TypeScript](https://www.typescriptlang.org/) compiler. It is used by the TypeScript compiler.
-* `typedoc.json`
+* `typedoc.json`  
 The `typedoc.json` file contains configuration for the [TypeDoc](https://typedoc.org/) documentation generator. It is used by the TypeDoc documentation generator.
