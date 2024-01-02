@@ -15,7 +15,7 @@ The implementation of the `Point` interface is in this case irrelevant. This cat
 One of the most important categorizations is the categorization of objects into *bound* and *unbound*.  
 We can think of *unbound* objects as of lightweight data objects. They only store data and can calculate some basic properties of themselves. They are independent of any other objects. All of their properties remain constant, if not changed by the user.  
 
-*Bound* objects are objects that are part of the internal dependency graph (more information can be found on the [[Dependecny graph]] page). This means, that the value of their properties is dependent on the values of properties of their dependencies and can change if the values of their dependencies change. These objects are also *bound* to a specific plane. This means they will show up while iterating over the objects of the plane.  
+*Bound* objects are objects that are part of the internal dependency graph (more information can be found on the [[Dependency graph]] page). This means, that the value of their properties is dependent on the values of properties of their dependencies and can change if the values of their dependencies change. These objects are also *bound* to a specific plane. This means they will show up while iterating over the objects of the plane.  
 *Bound* objects are created using methods that start with `create`, `construct` or `extract` and are created explicitly by the user. Be careful when creating *bound* objects, beacuse they are not garbage collected (this happens, beacause a reference to the object is stored in the plane). Using *bound* objects for temporary calculations is therefore not recommended.
 
 #### Create vs. Construct vs. Extract
